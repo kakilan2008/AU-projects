@@ -29,7 +29,7 @@ int main()
         printf("Enter coordinates for dropping");
         scanf("%d",&c);
         // loop to drop the character
-        for(int i=5;i>=1;i--)
+        for(int i=5;i>=0;i--)
         {
             if(board[i][c]=='R'||board[i][c]=='Y')
                 continue;
@@ -136,7 +136,7 @@ int rightdiag(char board[6][7])
     {
         for(int j=0;j<4;j++)
         {
-            if(board[i][j]==board[i+1][j+1]&&board[i][j]==board[i+2][j+2]&&board[i][j]==board[i+2][j+2])
+            if(board[i][j]==board[i+1][j+1]&&board[i][j]==board[i+2][j+2]&&board[i][j]==board[i+3][j+3])
             {
                 if(board[i][j]=='R')
                 {
